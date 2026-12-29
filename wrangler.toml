@@ -11,3 +11,4 @@ ADMIN_RAW_BASE = "https://raw.githubusercontent.com/20070819xh-coder/WARP.yaml/r
 [[kv_namespaces]]
 binding = "KV"
 id = "ca3b53ae8fb94ff0a1dffff096cd3009"
+# deploy
